@@ -1,0 +1,1 @@
+var e=(e,t=1400)=>`/coral/images/${e}-${t}.jpg`;export{e as t};
